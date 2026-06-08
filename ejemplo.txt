@@ -1,9 +1,2 @@
-1
-2
-3
-cuatro
-hola 
-
-como estas
-3
-4
+hoola 
+como 
